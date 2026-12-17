@@ -1,4 +1,18 @@
 # 🚦 Smart Street Object Detection Using YOLO11
+## 🌐 Live Web Application
+
+🚀 Try the Smart Street Object Detection Dashboard online!
+
+🔗 Live Demo:
+https://yolo-street-detection-shikha.streamlit.app
+
+### Features of the Live Application
+
+✅ Upload Street Images
+✅ Detect Cars, Buses, Trucks and People
+✅ View Detection Results with Bounding Boxes
+✅ Display Object Counts
+✅ Interactive Detection Summary Dashboard
 
 ## 📌 Project Overview
 
@@ -95,15 +109,7 @@ Step 5: Open the application in your browser.
 
 The application will display an interface for uploading street images.
 
-## 📸 Application Output
 
-The application displays:
-
-1. Uploaded Street Image
-2. Detection Result with Bounding Boxes
-3. Detection Summary
-4. All Detected Objects
-5. Total Number of Objects
 
 ## 📈 Project Outcome
 
