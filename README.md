@@ -4,7 +4,7 @@
 🚀 Try the Smart Street Object Detection Dashboard online!
 
 🔗 Live Demo:
-https://yolo-street-detection-shikha.streamlit.app
+https://yolo-street-detection-first.streamlit.app
 
 ### Features of the Live Application
 
